@@ -1,0 +1,20 @@
+### Footprint positions - created on Sun Dec 20 23:51:58 2026 ###
+### Printed by KiCad version 7.0.11+dfsg-1build4
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                         Package                                                  PosX       PosY       Rot  Side
+C2        10nF                        C_0805_2012Metric                                    113.5000  -116.5000   90.0000  bottom
+C3        47nF                        C_0805_2012Metric                                    117.0000  -116.5000   90.0000  bottom
+C4        4.7nF                       C_0805_2012Metric                                    121.0000  -116.5000   90.0000  bottom
+U1        54123-type_(replaces_COB1)  SOIC-8_3.9x4.9mm_P1.27mm                             116.0000  -122.0000    0.0000  bottom
+C1        10nF_50V                    C_Disc_D7.5mm_W5.0mm_P5.00mm                         104.0000  -123.5000    0.0000  top
+CS1       10uF_25V                    CP_Radial_D5.0mm_P2.00mm                             125.0000  -122.0000    0.0000  top
+D1        1N4007                      D_DO-41_SOD81_P10.16mm_Horizontal                    137.0000  -104.5000    0.0000  top
+D2        1N4007                      D_DO-41_SOD81_P10.16mm_Horizontal                    137.0000  -110.5000    0.0000  top
+D3        1N4007                      D_DO-41_SOD81_P10.16mm_Horizontal                    137.0000  -116.5000    0.0000  top
+D4        1N4007                      D_DO-41_SOD81_P10.16mm_Horizontal                    137.0000  -122.5000    0.0000  top
+Q1        BT169D                      TO-92_Inline_Wide                                    126.0000  -113.0000    0.0000  top
+RD1       100k_1W                     R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal   113.0000  -131.5000    0.0000  top
+RT1       3k9_1W_(set_for_IΔn)       R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal   112.0000  -104.0000    0.0000  top
+RV1       10D471K                     RV_Disc_D12mm_W4.2mm_P7.5mm                          138.0000  -128.5000    0.0000  top
+## End

@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "RCD_Breaker")(type "KiCad")(uri "${KIPRJMOD}/rcd_breaker.kicad_sym")(options "")(descr "RCD breaker project symbols"))
+)
