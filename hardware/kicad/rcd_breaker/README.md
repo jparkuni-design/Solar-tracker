@@ -10,6 +10,22 @@ was rebuilt as one standalone 60 × 36 mm, 2-layer board.
 |---|---|
 | ![top](fab/preview_top.png) | ![bottom](fab/preview_bottom_mirrored.png) |
 
+## 3D model
+
+![3D render](3d/render_angled.png)
+
+* `3d/rcd_breaker.step`: STEP model of the board with all parts. Opens in FreeCAD, Fusion 360,
+  SolidWorks or Onshape, so you can check fit in the breaker housing.
+* `3d/rcd_breaker.glb`: textured model with solder mask, silkscreen, traces and holes. Opens in
+  Blender, Windows 3D Viewer or any glTF web viewer.
+* `3d/render_*.png`: angled, top, bottom and side renders.
+
+To regenerate the STEP file (it needs KiCad's 3D model library):
+
+```bash
+kicad-cli pcb export step --subst-models -f -o 3d/rcd_breaker.step rcd_breaker.kicad_pcb
+```
+
 ## How it works
 
 ```
@@ -74,6 +90,7 @@ layers with no vias. Conformal-coat the finished boards.
 * `rcd_breaker.kicad_pro / .kicad_sch / .kicad_pcb`: open in KiCad 7 or newer.
 * `rcd_breaker.kicad_sym` + `sym-lib-table`: project symbols (SCR, leakage IC).
 * `rcd_breaker_schematic.pdf`: the printable schematic.
+* `3d/`: STEP and GLB 3D models, plus renders.
 * `fab/rcd_breaker_gerbers.zip`: Gerbers and Excellon drill files, ready to upload to a PCB fab.
 * `fab/rcd_breaker-pos.txt`: pick-and-place positions.
 * `tools/generate.py`: the `PARTS` table is the single source of truth. It writes the
